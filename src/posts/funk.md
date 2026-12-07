@@ -24,7 +24,7 @@ I have this 'Make Bad Art' sticker on my fridge, and i think embracing that will
 
 ## Grief
 
-Jesus christ the grief is real, in the last 18 months i've lost 3 grandparents, two pets, my relationship, kind of another relationship. My grandma and namesake is also in hospital, potentially for end of life care. Literally whole life is being redirected. Like i'm doing okay, I think i will be okay. But my god it just feels like i keep getting punched in the face with *everything*. Over it. 
+Jesus christ the grief is real, in the last 18 months i've lost 3 grandparents, two pets, my relationship, kind of another relationship. My grandma and namesake is also in hospital, potentially for end of life care. Literally my whole life is being rebuilt in real time. Like i'm doing okay all things considere. I think i will be okay. But my god it just feels like i keep getting punched in the face with *everything*. Over it. 
 
 
 
