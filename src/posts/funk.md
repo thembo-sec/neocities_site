@@ -26,11 +26,6 @@ I have this 'Make Bad Art' sticker on my fridge, and i think embracing that will
 
 Jesus christ the grief is real, in the last 18 months i've lost 3 grandparents, two pets, my relationship, kind of another relationship. My grandma and namesake is also in hospital, potentially for end of life care. Literally whole life is being redirected. Like i'm doing okay, I think i will be okay. But my god it just feels like i keep getting punched in the face with *everything*. Over it. 
 
-## Relationships
-
-Extra confusing is my relationship with one of my closest friends, where there is a deep intimacy and shared way of living. it feels silly, but i like the image of dancing in the kitchen while they sew, or being curled on a porch together with a morning coffee. I could see it being easy to build a life together. currently trying not to let that one spill out in a way that damages things (to varying degrees of success). choosing to not pursue it feels like objectively the right decision given where my head is at, but fuuuuck did i want to be with them, and its hard not to feel like i've just... missed my chance. 
-
-If it happens, it happens, but i can't live and build my life in a way that has that as an expectation. Timing sucks, hate this, really want to kiss 'em. 
 
 
 # The good and things i'm looking forward to
