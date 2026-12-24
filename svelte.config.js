@@ -4,17 +4,24 @@ import { mdsvex, escapeSvelte } from "mdsvex";
 import { enhancedImages } from 'mdsvex-enhanced-images';
 import { defaultResolverFactory } from 'mdsvex-enhanced-images'
 import { join } from 'path';
+import remarkToc from 'remark-toc'
+import rehypeSlug from 'rehype-slug'
 
 import { createHighlighter } from 'shiki';
 
 /** @type {import('mdsvex').MdsvexOptions} */
 const mdsvexOptions = {
-	remarkPlugins: [enhancedImages,
+	remarkPlugins: [
+		[enhancedImages,
 		{
 			resolve: defaultResolverFactory((path) =>
 				join('static', 'images', path)
 			)
 		}],
+		[remarkToc, { tight: true }]
+	],
+	rehypePlugins: [ rehypeSlug
+	],
 	extensions: ['.md'],
 	highlight: {
 		highlighter: async (code, lang = "text") => {
