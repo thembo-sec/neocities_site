@@ -1,4 +1,4 @@
-export type Categories = 'code' | 'cyber' | 'fashion' | 'arts'
+export type Categories = 'code' | 'cyber' | 'fashion' | 'arts' | 'photography' | 'gender'
 
 export type Post = {
     title: string,
