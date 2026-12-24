@@ -17,7 +17,7 @@ While visiting my parents in October last year, my dad gave me his old Olympus O
 - Canon Sure Shot Ace
 - Olympus Pen F Digital
 
-In August 2023 my partner underwent a routine medical procedure and suffered from complications that nearly killed them. It continued to nearly kill them for several months, and severely crippled their quality of life to the point that they are finally starting to wean off the medication that kept them alive over two years later. 
+In August 2023 my partner underwent a routine medical procedure and suffered from complications that nearly killed them. It continued to nearly kill them for several months, and severely crippled their quality of life to the point that they are finally starting to wean off the medication that kept them alive over two years later.
 
 I lost count of the number of emergency visits after the twelfth, about four months in. I have panic attacks when Im presented with the possibility of having to present to an Emergency Department.
 
@@ -35,4 +35,4 @@ Honestly, my insistence on taking pictures of them is completely selfish. I get 
 
 "It's nice to get a reminder that I exist, that I exist in other peoples lives."
 
-It was probably one of the most meaningful things anyone has ever said to me. I often wish the people in my life could see themselves the way I do, we're all far harder on ourselves than we should be. I don't know if i've ever had a close friend who hasn't shared to me that they sometimes believe that their friends don't like them that much. Its a thought I have all the time myself! Its nice being able to share with someone the way you see them. 
+It was probably one of the most meaningful things anyone has ever said to me. I often wish the people in my life could see themselves the way I do, we're all far harder on ourselves than we should be. I don't know if i've ever had a close friend who hasn't shared to me that they sometimes believe that their friends don't like them that much. Its a thought I have all the time myself! Its nice being able to share with someone the way you see them.

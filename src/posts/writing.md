@@ -28,5 +28,5 @@ I opted to do this, as I figured my daily use of markdown would make it the idea
 
 ## References
 
-- https://joyofcode.xyz/sveltekit-markdown-blog#setting-up-mdsvex
-- https://skeleton.dev/docs
+- <https://joyofcode.xyz/sveltekit-markdown-blog#setting-up-mdsvex>
+- <https://skeleton.dev/docs>

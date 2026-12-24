@@ -11,6 +11,9 @@ import { createHighlighter } from 'shiki';
 
 /** @type {import('mdsvex').MdsvexOptions} */
 const mdsvexOptions = {
+	// TODO(mdsvex-migrate): remarkPlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
+	// TODO(mdsvex-migrate): remarkPlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
+	// TODO(mdsvex-migrate): remarkPlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
 	remarkPlugins: [
 		[enhancedImages,
 		{
@@ -20,10 +23,16 @@ const mdsvexOptions = {
 		}],
 		[remarkToc, { tight: true }]
 	],
+	// TODO(mdsvex-migrate): rehypePlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
+	// TODO(mdsvex-migrate): rehypePlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
+	// TODO(mdsvex-migrate): rehypePlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
 	rehypePlugins: [ rehypeSlug
 	],
 	extensions: ['.md'],
 	highlight: {
+		// TODO(mdsvex-migrate): pass a synchronous highlighter as `highlight` itself, returning plain HTML without escapeSvelte or {@html}. See https://mdsvex.com/docs#syntax-highlighting-in-0x
+		// TODO(mdsvex-migrate): pass a synchronous highlighter as `highlight` itself, returning plain HTML without escapeSvelte or {@html}. See https://mdsvex.com/docs#syntax-highlighting-in-0x
+		// TODO(mdsvex-migrate): pass a synchronous highlighter as `highlight` itself, returning plain HTML without escapeSvelte or {@html}. See https://mdsvex.com/docs#syntax-highlighting-in-0x
 		highlighter: async (code, lang = "text") => {
 			const highlighter = await createHighlighter({
 				themes: ['catppuccin-macchiato'],
@@ -34,9 +43,11 @@ const mdsvexOptions = {
 			return `{@html \`${html}\` }`
 		}
 	},
-	layout: {
-		_: './src/mdsvex.svelte'
-	}
+	templates: {
+		default: './src/mdsvex.svelte'
+	},
+	heading_ids: true,
+	smart_punctuation: true
 }
 
 /** @type {import('@sveltejs/kit').Config} */

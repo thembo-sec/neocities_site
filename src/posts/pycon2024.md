@@ -14,15 +14,15 @@ published: true
 
 # PyCon 2024
 
-This year I had the privilege of getting to talk at PyCon AU, held in Melbourne. It was a nice change of pace from the security conferences I normally attend, being dedicated to the programming language rather than any specific industry meant that the attendees had an incredibly diverse range of careers and experiences. 
+This year I had the privilege of getting to talk at PyCon AU, held in Melbourne. It was a nice change of pace from the security conferences I normally attend, being dedicated to the programming language rather than any specific industry meant that the attendees had an incredibly diverse range of careers and experiences.
 
 Not only did I learn a lot, I think I can say that I walked away with a bunch of new friends! That and it was possibly the most queer conference i've ever attended, almost as gay as pride tbh.
 
 ## My Talk
 
-I ended up speaking on the first day, in the [DevOops specialist track](https://2024.pycon.org.au/devoops/). This group of talks was dedicated to the mistakes people have made while programming, and what they've learnt from them. 
+I ended up speaking on the first day, in the [DevOops specialist track](https://2024.pycon.org.au/devoops/). This group of talks was dedicated to the mistakes people have made while programming, and what they've learnt from them.
 
-My talk was the result of playing with a few things as a way of entertaining myself while writing a bunch of boilerplate REST clients. Turns out you can write less code, while making it even less legible by using some of the features exposed via python's dunder methods (magic methods.) 
+My talk was the result of playing with a few things as a way of entertaining myself while writing a bunch of boilerplate REST clients. Turns out you can write less code, while making it even less legible by using some of the features exposed via python's dunder methods (magic methods.)
 
 PyCon kindly recorded and published the talk, and the code is up on my github for interest.
 
@@ -38,10 +38,9 @@ The whole conference was absolutely packed with some stellar talks. I'd say just
 - [Failsafes and Safety Fails: How to crash a train and other lessons for software engineers](https://2024.pycon.org.au/program/GF3NJK/)
 - [Commissioning tools at the Australian Synchrotron, or, how to get a bazillion dollars worth of toys to play nicely together](https://2024.pycon.org.au/program/MQQJYE/)
 
-
 ## Flip Floperator
 
-Apparently there's a running joke at the conference about the Flip Floperator, which is a weird operator in ruby where once the state is set to true from a conditional, it will return true until another conditional is met. Its kind of an odd implementation of a hardware flip flop. 
+Apparently there's a running joke at the conference about the Flip Floperator, which is a weird operator in ruby where once the state is set to true from a conditional, it will return true until another conditional is met. Its kind of an odd implementation of a hardware flip flop.
 
 Anyway, a friend I made at the conference told me I should have a crack at an implementation while I was bored at the airport. Here's mine:
 

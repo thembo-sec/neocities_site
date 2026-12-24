@@ -13,7 +13,7 @@ slug: leather_jackets
 
 The other day a friend of mine took me along to experimental music night. Lots of punks there, or people that share that aesthetic I guess. Leather jackets -covered in patches and painted on imagery - adorned the shoulders of many of the people there.
 
-Skinny jeans, multicoloured from different fabrics to cover all the repaired holes, reminded me of Japanese Boro fabric. The ship of Theseus is a thought experiment concerned with how the identity of an object changes as all of its components are replaced over time. I think these jeans *gain* identity through their constant repair and replacement. I'm sure smarter people than myself have commented on this before.
+Skinny jeans, multicoloured from different fabrics to cover all the repaired holes, reminded me of Japanese Boro fabric. The ship of Theseus is a thought experiment concerned with how the identity of an object changes as all of its components are replaced over time. I think these jeans _gain_ identity through their constant repair and replacement. I'm sure smarter people than myself have commented on this before.
 
 It's hard not to feel like an outsider in this space. To be fair I am one. Not in a way that is ostracising, people are friendly and chatty and I'm never made to feel like I don't belong. It's almost like visiting your immigrant friends family, everyone is incredibly welcoming, you have a great time. But there is a clear cultural difference. These differences are often felt in language, food, mannerisms etc... but the most interesting one to me is clothing.
 
