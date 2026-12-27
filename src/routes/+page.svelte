@@ -2,9 +2,9 @@
 	import type { Post } from '$lib/types';
 	import { formatDate } from '$lib/utils';
 
-	let posts: Post[] = [];
+	let posts: Post[] = $state([]);
 
-	let tags: string = '';
+	let tags: string = $state('');
 
 	function filterTags(category: string): void {
 		if (tags === category) {
@@ -51,7 +51,7 @@
 						{#each post.categories as category}
 							<button
 								class="chip variant-filled-primary hover:variant-filled-secondary"
-								on:click={() => filterTags(category)}
+								onclick={() => filterTags(category)}
 							>
 								{#if category === tags}
 									<span>⤫</span>

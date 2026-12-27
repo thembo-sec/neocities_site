@@ -1,7 +1,11 @@
 <script lang="ts">
-	export let viewBoxSetting = '0 0 100 100';
 
-	export let scale = '1';
+	interface Props {
+		viewBoxSetting?: string;
+		scale?: string;
+	}
+
+	let { viewBoxSetting = '0 0 100 100', scale = '1' }: Props = $props();
 </script>
 
 <svg

@@ -1,7 +1,11 @@
 <script lang="ts">
 	import SvelteMarkdown from 'svelte-markdown';
 
-	export var pageSource: string = '';
+	interface Props {
+		pageSource?: string;
+	}
+
+	let { pageSource = '' }: Props = $props();
 </script>
 
 <SvelteMarkdown source={pageSource}></SvelteMarkdown>

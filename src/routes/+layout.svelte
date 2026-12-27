@@ -19,7 +19,7 @@
 
 	initializeStores();
 
-	let currentTile: number = 0;
+	let currentTile: number = $state(0);
 
 	const drawerStore = getDrawerStore();
 
@@ -32,7 +32,7 @@
 		drawerStore.open(drawerSettings);
 	}
 
-	export let data;
+	let { data, children } = $props();
 </script>
 
 <Drawer position="left">
@@ -67,18 +67,22 @@
 			<span>Links</span>
 		</AppRailAnchor>
 
-		<svelte:fragment slot="trail">
-			<AppRailAnchor
-				bind:group={currentTile}
-				name="github-tile"
-				value={2}
-				href="https://github.com/thembo-sec"
-			>
-				<svelte:fragment slot="lead">
-					<GitHubLogo viewBoxSetting={'0 0 100 100'} scale=".6"></GitHubLogo>
-				</svelte:fragment>
-			</AppRailAnchor>
-		</svelte:fragment>
+		{#snippet trail()}
+			
+				<AppRailAnchor
+					bind:group={currentTile}
+					name="github-tile"
+					value={2}
+					href="https://github.com/thembo-sec"
+				>
+					{#snippet lead()}
+							
+							<GitHubLogo viewBoxSetting={'0 0 100 100'} scale=".6"></GitHubLogo>
+						
+							{/snippet}
+				</AppRailAnchor>
+			
+			{/snippet}
 	</AppRail>
 </Drawer>
 
@@ -90,20 +94,24 @@
 			gridColumns="grid-cols-3"
 			background="bg-surface-200-700-token"
 		>
-			<svelte:fragment slot="lead">
-				<button type="button" class="btn btn-lg variant-filled" on:click={openMenu}>
-					<i class="fa-solid fa-bars text-2xl" />
-				</button>
-			</svelte:fragment>
+			{#snippet lead()}
+					
+					<button type="button" class="btn btn-lg variant-filled" onclick={openMenu}>
+						<i class="fa-solid fa-bars text-2xl"></i>
+					</button>
+				
+					{/snippet}
 			<a href="/"><span class="h3">Incoherent Ramblings</span></a>
-			<svelte:fragment slot="trail">
-				<div>
-					<LightSwitch />
-				</div>
-			</svelte:fragment>
+			{#snippet trail()}
+					
+					<div>
+						<LightSwitch />
+					</div>
+				
+					{/snippet}
 		</AppBar>
 	</header>
 	<main>
-		<slot />
+		{@render children?.()}
 	</main>
 </div>

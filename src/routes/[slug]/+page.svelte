@@ -1,8 +1,12 @@
 <script lang="ts">
 	import { formatDate } from '$lib/utils';
 
-	/** @type {import('./$types').PageData} */
-	export let data;
+	
+	interface Props {
+		data: import('./$types').PageData;
+	}
+
+	let { data }: Props = $props();
 </script>
 
 <svelte:head>
@@ -28,7 +32,7 @@
 
 			<!-- Post -->
 			<div class="prose">
-				<svelte:component this={data.content} />
+				<data.content />
 			</div>
 		</div>
 	</article>
