@@ -6,7 +6,6 @@ import type { Plugin, ResolvedConfig } from 'vite';
 import path from 'path';
 import fm from 'yaml-front-matter';
 import fs from 'fs-extra';
-import { enhancedImages } from '@sveltejs/enhanced-img';
 
 
 /**  
@@ -95,5 +94,5 @@ function writeRss(): Plugin {
 
 
 export default defineConfig({
-	plugins: [enhancedImages(), sveltekit(), purgeCss(), { ...writeRss(), enforce: 'pre' }]
+	plugins: [ sveltekit(), purgeCss(), { ...writeRss(), enforce: 'pre' }]
 });
