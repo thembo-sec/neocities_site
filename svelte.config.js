@@ -4,30 +4,17 @@ import { mdsvex, escapeSvelte } from "mdsvex";
 import { enhancedImages } from 'mdsvex-enhanced-images';
 import { defaultResolverFactory } from 'mdsvex-enhanced-images'
 import { join } from 'path';
-import remarkToc from 'remark-toc'
-import rehypeSlug from 'rehype-slug'
 
 import { createHighlighter } from 'shiki';
 
 /** @type {import('mdsvex').MdsvexOptions} */
 const mdsvexOptions = {
-	// TODO(mdsvex-migrate): remarkPlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
-	// TODO(mdsvex-migrate): remarkPlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
-	// TODO(mdsvex-migrate): remarkPlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
-	remarkPlugins: [
-		[enhancedImages,
+	remarkPlugins: [enhancedImages,
 		{
 			resolve: defaultResolverFactory((path) =>
 				join('static', 'images', path)
 			)
 		}],
-		[remarkToc, { tight: true }]
-	],
-	// TODO(mdsvex-migrate): rehypePlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
-	// TODO(mdsvex-migrate): rehypePlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
-	// TODO(mdsvex-migrate): rehypePlugins is gone, remove it and its imports once each plugin has a replacement. See https://mdsvex.com/docs#coming-from-remark-and-rehype-plugins
-	rehypePlugins: [ rehypeSlug
-	],
 	extensions: ['.md'],
 	highlight: {
 		// TODO(mdsvex-migrate): pass a synchronous highlighter as `highlight` itself, returning plain HTML without escapeSvelte or {@html}. See https://mdsvex.com/docs#syntax-highlighting-in-0x
