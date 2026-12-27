@@ -93,5 +93,5 @@ function writeRss(): Plugin {
 
 
 export default defineConfig({
-	plugins: [ sveltekit(), purgeCss(), { ...writeRss(), enforce: 'pre' }]
+	plugins: [ sveltekit(), { ...writeRss(), enforce: 'pre' }]
 });
