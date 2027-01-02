@@ -53,5 +53,11 @@
     "shiki": "^1.15.2",
     "svelte-markdown": "^0.4.1",
     "yaml-front-matter": "^4.1.1"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true,
+    "fsevents@2.3.3": true,
+    "sharp@0.33.5": true,
+    "svelte-preprocess@5.1.4": true
   }
 }
